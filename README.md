@@ -26,5 +26,4 @@ It provides basic Create, Read, Update, and Delete (CRUD) operations for managin
 
 ---
 
-## 📂 Project Structure
 
